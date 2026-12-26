@@ -13,7 +13,7 @@
     }
   },
   "verified_model_sha256": "6612a52e58966c1a67d743111759d96579a91df527eebfa687887d1d2b22b6b6",
-  "verified_at": "2026-12-25T11:00:07.999Z",
+  "verified_at": "2026-12-26T10:31:58.004Z",
   "evidence_sha256": null,
   "coverage": [
     "source-checked",
@@ -31,12 +31,12 @@
       "topics": "e705852995ab26d0cf4b9ddb3f188e89caf316ff"
     }
   },
-  "observed_at": "2026-12-25T11:00:14.237Z",
+  "observed_at": "2026-12-26T10:32:05.542Z",
   "observed_coverage": [],
   "comparison_status": "NOT_VERIFIABLE",
   "comparison_source": "remote-branches",
   "error": "OBSERVATION_UNAVAILABLE",
-  "run_id": "51774288953",
-  "workflow_run_number": 127,
+  "run_id": "51935044658",
+  "workflow_run_number": 128,
   "workflow_run_attempt": 1
 }
